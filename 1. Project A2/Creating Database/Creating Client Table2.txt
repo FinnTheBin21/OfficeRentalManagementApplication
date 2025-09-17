@@ -1,0 +1,205 @@
+CREATE TABLE [Company] (
+    [CompanyID] INTEGER ,
+    [CompanyName] VARCHAR(100),
+	[Add1] VARCHAR(100),
+	[Postcode] VARCHAR(100),
+	[County] VARCHAR(100),
+
+	CONSTRAINT [PK_Company] PRIMARY KEY (CompanyID)
+	);
+
+	
+	INSERT INTO [Company] (CompanyID,CompanyName, Add1,Postcode,County )
+	VALUES
+	('1','Jp Contractors','4 Bushfeild Mill','NS28 9TE','Ireland'),
+	('2','Big Meat Steakhouse','7 Plesent Road ','G72 0TQ','Canada'),
+	('3','Small Sausage Cafe', '15 Smelly Creek','V5C 8JF','Ireland'),
+	('4','Mcinroy beer distillary','63 Lonely Road','SN5E 2WE','Canada'),
+	('5','Amazon','3 bingus street','H0 9GS','Canada'),
+	('6','Mcdonalds','6 Shrek Place','H5K 4XW','Ireland'),
+	('7','EA', '12 London Place' ,'YI6Z 2TQ','Canada'),
+	('8','Steam','78 Monkey Road','DP52 6ZJ','Netherlands'),
+	('9','Microsoft', '215 San Cristobal Rd','YI6Z 2TQ','Ireland' ),
+	('10','Tims Sardine Bait', '56 Dalies Rd' ,'L7 2ZU','Ireland'),
+	('11','Seaside bakery', '4901 Cumbre Del Sur' ,'YI6Z 2TQ','Ireland'),
+	('12','Cat food supermarket', '54 Sandia Crest' ,'DP52 6ZJ','Netherlands'),
+	('13','IHateMakingCompanyNames', '6353 Juan Tabo Blvd' ,'L7 2ZU','Ireland'),
+	('14','Burger King','9809 Margo Street','L7 2ZU','Netherlands'),
+	('15','Mcdongalds', '308 Negra Arroyo Lane' ,'B2 5EQ','Netherlands');
+	
+
+
+	
+
+CREATE TABLE [Client] (
+    [ClientFN] VARCHAR(255) ,
+    [ClientSN] VARCHAR(255) ,
+    [ClientID] INTEGER ,
+    [CompanyID] INTEGER ,
+    [Tell] VARCHAR(100) ,
+    [Email] VARCHAR(255) ,
+    [Add1] VARCHAR(255) ,
+    [PostCode] VARCHAR(10) ,
+    [County] VARCHAR(50) ,
+    [Active] INTEGER ,
+    [DateOfRegistration] VARCHAR(255),
+	CONSTRAINT [PK_CLIENT] PRIMARY KEY (CLIENTID),
+	CONSTRAINT [FK_Company] FOREIGN KEY (CompanyID) REFERENCES [Company]([CompanyID]), 
+);
+GO
+
+INSERT INTO [Client] (ClientFN,ClientSN,ClientID,CompanyID,Tell,Email,Add1,PostCode,County,Active,DateOfRegistration)
+VALUES
+  ('Rose','Salinas',1,8,'(01626) 747637','augue.eu.tellus@aol.couk','P.O. Box 656, 1358 Nullam Ave','NS28 9TE','Ulster',1,'30/11/2013'),
+  ('Jeremy','Prince',2,7,'(01787) 714477','mauris.integer@icloud.com','Ap #238-2072 In, Rd.','G72 0TQ','Connacht',0,'29/10/2018'),
+  ('Meredith','Melendez',3,10,'(01643) 028384','gravida.praesent@icloud.org','688-6712 Ligula. St.','V5C 8JF','Leicestershire',1,'16/08/2011'),
+  ('Latifah','Kim',4,7,'(01722) 678487','eget.mollis@protonmail.net','P.O. Box 511, 5826 Ipsum. Street','T8L 5KT','Connacht',0,'31/12/2012'),
+  ('Harlan','Hunt',5,9,'(01267) 563813','purus.maecenas@protonmail.couk','P.O. Box 807, 5884 Taciti Avenue','G6 7TK','Flintshire',1,'31/08/2015'),
+  ('Chase','Hays',6,6,'(01067) 208302','cubilia.curae@hotmail.com','Ap #148-7891 Malesuada Road','K2 3GO','Northumberland',1,'03/06/2017'),
+  ('Violet','Lindsay',7,6,'(01816) 405424','suscipit.nonummy@hotmail.net','1099 Vel Rd.','C93 5QR','Ulster',0,'23/12/2018'),
+  ('Jermaine','Leblanc',8,11,'(01632) 876314','maecenas.ornare.egestas@protonmail.edu','Ap #302-8647 Sit Avenue','G81 0KQ','Leinster',0,'08/08/2014'),
+  ('Reed','Stanley',9,6,'(01564) 588311','aliquam@icloud.ca','Ap #677-6173 Mauris St.','KS3 9WH','Dunbartonshire',0,'11/11/2017'),
+  ('Nadine','Noel',10,14,'(01882) 365864','feugiat.placerat.velit@aol.edu','262-3402 Orci St.','DG9 3BH','Connacht',1,'02/11/2011'),
+  ('Vernon','Gonzalez',11,8,'(01782) 367727','mollis@hotmail.edu','P.O. Box 471, 3083 Pede, Ave','MV6 2KR','Munster',1,'11/09/2011'),
+  ('Macon','Walsh',12,11,'(01271) 784570','facilisis@protonmail.ca','P.O. Box 459, 8835 Donec Rd.','DO2 2JB','Cambridgeshire',1,'21/12/2018'),
+  ('Dorian','Trujillo',13,3,'(01807) 577531','nascetur.ridiculus@google.com','6041 Adipiscing Av.','D4 8CF','Munster',1,'13/06/2020'),
+  ('Gage','Garrett',14,13,'(01291) 744777','proin.eget@outlook.net','Ap #627-7448 In Rd.','BM47 9KW','Munster',0,'04/12/2016'),
+  ('Judah','Mcfarland',15,9,'(01358) 932300','vivamus@outlook.ca','802-4585 Sem. St.','L1W 2NY','Ulster',1,'11/01/2016'),
+  ('Noah','Tucker',16,7,'(01472) 885489','litora.torquent.per@yahoo.net','Ap #565-5819 Fusce St.','H0 9GS','Leinster',0,'13/12/2017'),
+  ('Mira','Wells',17,11,'(01796) 978041','adipiscing.lacus.ut@outlook.couk','Ap #627-5540 Magna Rd.','I8 4MR','Lincolnshire',0,'11/12/2012'),
+  ('Lillith','Mayo',18,8,'(01071) 714262','ligula.aenean.gravida@google.net','Ap #510-5180 Sodales Rd.','SH3 0SR','Ulster',1,'17/09/2012'),
+  ('Gregory','Rose',19,3,'(01660) 111214','id.ante@outlook.ca','Ap #391-6804 Facilisis St.','YP9Q 1FR','Midlothian',1,'26/10/2018'),
+  ('Haley','Vaughn',20,14,'(01031) 287626','integer.id@google.org','Ap #293-1463 Commodo Ave','OP26 9LU','Nottinghamshire',1,'25/09/2014'),
+  ('Celeste','Mcdonald',21,5,'(01592) 272664','eu.elit@outlook.ca','Ap #471-5273 Ac Ave','L04 0IZ','Midlothian',0,'29/03/2020'),
+  ('Yardley','Wiggins',22,12,'(01682) 972682','imperdiet@outlook.org','Ap #701-2363 Luctus St.','BL8 7SV','Ulster',0,'05/07/2018'),
+  ('Megan','Hodges',23,10,'(01113) 375029','dui.semper@protonmail.edu','5365 Sed, Road','WM5W 1WG','Hampshire',0,'11/12/2021'),
+  ('Joel','Snider',24,3,'(01038) 269327','eu.eleifend@icloud.com','678 Non St.','U10 6PI','Denbighshire',0,'12/02/2020'),
+  ('Camilla','Blevins',25,7,'(01549) 492485','purus@aol.edu','147-6851 Quisque Av.','F0P 7GJ','Pembrokeshire',0,'16/09/2017'),
+  ('Graham','Rutledge',26,6,'(01112) 711672','nunc@aol.couk','P.O. Box 278, 4227 Eget Rd.','L7 2ZU','Leinster',1,'31/05/2012'),
+  ('Tyler','Morrow',27,8,'(01719) 392782','est.ac.mattis@aol.org','Ap #796-101 Nam Avenue','SN5E 2WE','Surrey',0,'21/11/2016'),
+  ('Orli','Benjamin',28,3,'(01146) 643798','auctor.ullamcorper@hotmail.org','994-6022 Massa Avenue','YI6Z 2TQ','Munster',1,'29/10/2016'),
+  ('Kyla','Harris',29,10,'(01867) 565265','ac.libero@aol.couk','Ap #449-2306 Laoreet Street','ND6 3RH','Munster',1,'02/11/2016'),
+  ('Karleigh','Mccullough',30,15,'(01385) 241457','magna.lorem@outlook.edu','773-826 Luctus Av.','LN4 8BT','Surrey',0,'05/02/2021'),
+  ('Noel','Gomez',31,13,'(01731) 773543','curabitur.ut@aol.edu','1433 Ac Road','RI2I 7FT','Connacht',0,'22/02/2020'),
+  ('Jenette','Shields',32,2,'(01380) 456740','aliquet.phasellus@outlook.com','721-7702 Dapibus Rd.','NO4 3LR','Brecknockshire',1,'25/02/2017'),
+  ('Jael','Jackson',33,9,'(01235) 416857','aliquet.vel.vulputate@icloud.com','851-483 Aliquam Rd.','X6P 7NS','Ulster',1,'02/12/2015'),
+  ('Russell','Wyatt',34,6,'(01429) 451934','sem.vitae@google.edu','736-8751 In St.','AP5 6SF','Caithness',0,'28/02/2016'),
+  ('Ruth','Nash',35,9,'(01853) 433175','nulla@outlook.net','928-5755 Eget Av.','DR7X 2YG','Suffolk',1,'09/02/2021'),
+  ('Evelyn','Hinton',36,3,'(01019) 475831','natoque.penatibus.et@outlook.com','Ap #712-1509 In Road','E09 6NX','Munster',1,'12/05/2013'),
+  ('Fatima','Goff',37,8,'(01284) 117448','blandit.nam@aol.couk','Ap #173-3953 Tortor, Road','Q5V 4BY','Leinster',1,'24/05/2013'),
+  ('Odette','Giles',38,4,'(01924) 523979','sollicitudin.adipiscing.ligula@protonmail.ca','3603 Elit, Av.','Q4 9KB','Munster',1,'19/12/2012'),
+  ('Inez','Steele',39,13,'(01883) 687326','amet.luctus@outlook.ca','981-1493 Euismod Avenue','B7M 8EG','Connacht',0,'27/08/2021'),
+  ('Maite','Glover',40,13,'(01621) 616417','purus@hotmail.couk','P.O. Box 942, 3859 Donec St.','B2 5EQ','Ayrshire',0,'29/08/2018'),
+  ('Jermaine','Fields',41,5,'(01116) 840335','placerat.cras@outlook.edu','Ap #897-2623 Dui St.','CO5 2EJ','Argyllshire',1,'07/05/2013'),
+  ('Olympia','Sargent',42,2,'(01271) 214566','quam@outlook.com','569-5854 Metus. Avenue','Z1 9CD','Suffolk',0,'24/11/2016'),
+  ('Raya','Kennedy',43,3,'(01758) 457185','eu.placerat@icloud.edu','575-7956 Nunc. Road','DO5F 6NA','Carmarthenshire',1,'26/01/2019'),
+  ('Austin','Hobbs',44,8,'(01428) 261750','rutrum.urna.nec@yahoo.edu','452-805 Bibendum. St.','DP52 6ZJ','Connacht',1,'03/11/2018'),
+  ('Evan','Pearson',45,2,'(01448) 624204','feugiat.nec@google.ca','Ap #123-4748 At, Road','B8 8VL','Leinster',0,'18/03/2015'),
+  ('Linda','Vance',46,2,'(01331) 836378','tempus.mauris@protonmail.com','Ap #126-5216 Sit Road','H5K 4XW','Perthshire',1,'02/02/2020'),
+  ('Leslie','Andrews',47,10,'(01818) 716544','fusce.aliquam@outlook.edu','257-5384 Arcu. Avenue','DE9 2OP','Rutland',1,'19/04/2011'),
+  ('Orla','Cooke',48,11,'(01640) 457331','etiam.laoreet@yahoo.com','7104 Est, Street','G12 5MG','Worcestershire',0,'11/05/2015'),
+  ('Zahir','Griffith',49,7,'(01647) 136922','arcu.imperdiet@outlook.com','Ap #833-3342 Erat Street','JR5K 1GQ','Radnorshire',1,'08/07/2014'),
+  ('Priscilla','Kelley',50,8,'(01173) 617238','purus.duis@outlook.org','Ap #719-6529 Mattis Av.','N7L 1DB','Ulster',1,'22/02/2020');
+INSERT INTO [Client] (ClientFN,ClientSN,ClientID,CompanyID,Tell,Email,Add1,PostCode,County,Active,DateOfRegistration)
+VALUES
+  ('Gary','Lindsey',51,5,'(01985) 505765','et@yahoo.com','Ap #370-5445 Vulputate St.','F1H 6TH','Yorkshire',1,'04/10/2021'),
+  ('Alisa','Davidson',52,2,'(01395) 431495','etiam.bibendum.fermentum@hotmail.edu','P.O. Box 833, 2054 Habitant Rd.','ZK81 3QJ','Berkshire',1,'22/11/2017'),
+  ('Shana','Walsh',53,6,'(01793) 277591','nec.urna@outlook.ca','Ap #669-9632 At, Street','D25 7RE','Connacht',0,'10/11/2019'),
+  ('Colleen','Glenn',54,10,'(01677) 815383','sagittis.felis@yahoo.com','565-7182 Erat. Av.','B40 6WD','Munster',0,'29/11/2015'),
+  ('Shellie','Alexander',55,11,'(01381) 474451','adipiscing.non@icloud.edu','669-3177 Semper. Road','P7V 2FU','Ulster',1,'26/07/2013'),
+  ('Evan','Arnold',56,14,'(01746) 683585','fusce.fermentum@aol.edu','328-3294 Turpis. St.','BN5 7ZM','Leinster',0,'04/11/2015'),
+  ('Edward','Hodges',57,9,'(01452) 258218','parturient.montes@protonmail.couk','P.O. Box 429, 9275 Dis Av.','K5 1UF','Munster',0,'08/04/2014'),
+  ('Jamal','Hays',58,10,'(01691) 566828','lacus.vestibulum@aol.edu','1988 Faucibus St.','DL5F 7KI','Selkirkshire',1,'24/08/2021'),
+  ('Byron','Merrill',59,10,'(01403) 561646','sit.amet@google.org','P.O. Box 479, 1277 Et, St.','BE0J 7HC','Leinster',1,'10/09/2019'),
+  ('Indigo','Anthony',60,5,'(01984) 363425','tincidunt@hotmail.net','7254 Donec St.','CY31 2YJ','Lincolnshire',1,'03/01/2019'),
+  ('Wanda','Mcgowan',61,8,'(01439) 741796','et.ultrices@protonmail.couk','Ap #950-1881 Augue Road','Y69 2NI','Northamptonshire',1,'21/07/2011'),
+  ('Phillip','Mcmahon',62,2,'(01766) 877338','mauris.ipsum@hotmail.edu','708 At Road','A4 9AK','Connacht',1,'29/09/2014'),
+  ('Aurelia','Chaney',63,3,'(01468) 443671','vel@aol.ca','9786 Aliquet, St.','TM5 2CZ','Huntingdonshire',1,'11/05/2020'),
+  ('William','Boyer',64,1,'(01682) 336736','non.sollicitudin@hotmail.ca','525-5441 Nisi Ave','L81 5RU','Derbyshire',0,'19/08/2013'),
+  ('Yuli','Singleton',65,3,'(01933) 350288','at.pretium.aliquet@protonmail.net','1170 Convallis St.','S7A 1FS','Monmouthshire',1,'08/04/2011'),
+  ('Nigel','Richmond',66,15,'(01074) 783462','penatibus@aol.edu','684-3771 Tristique Avenue','M7 8IG','Bedfordshire',0,'15/04/2012'),
+  ('Ivana','George',67,9,'(01625) 477764','odio.sagittis@outlook.couk','5827 Accumsan Ave','LH8 2PN','Ulster',1,'12/12/2014'),
+  ('Summer','Herrera',68,7,'(01328) 264931','purus@google.couk','993-9075 Nec Av.','U23 8IE','Ulster',1,'28/10/2016'),
+  ('Aimee','Vasquez',69,13,'(01698) 181588','mollis@hotmail.couk','P.O. Box 456, 6210 Risus. Avenue','VU39 2XH','Wiltshire',0,'08/04/2013'),
+  ('Minerva','Conrad',70,8,'(01335) 438421','auctor@yahoo.com','P.O. Box 344, 7524 Nullam St.','O2R 9IL','Ulster',0,'25/04/2012'),
+  ('Peter','Munoz',71,12,'(01274) 113513','vel.quam@aol.net','987-5839 Aliquam Avenue','G7T 8YW','Glamorgan',1,'12/04/2012'),
+  ('Rose','Beard',72,8,'(01746) 553608','consectetuer.adipiscing@icloud.org','7823 Sed Rd.','G41 9OT','Munster',1,'26/03/2020'),
+  ('Mercedes','Valencia',73,8,'(01436) 234465','odio.auctor.vitae@google.org','507-4050 Semper Rd.','F9 9FB','Ulster',0,'11/06/2019'),
+  ('Prescott','Hanson',74,7,'(01672) 640558','lacinia.mattis@hotmail.ca','3610 Ante Road','D83 8NO','Herefordshire',0,'20/11/2014'),
+  ('Amity','Langley',75,4,'(01371) 381329','eu@icloud.com','Ap #935-678 Arcu. Ave','W6 2XT','Radnorshire',1,'29/11/2019'),
+  ('Amity','Horton',76,12,'(01737) 474579','auctor.vitae@icloud.ca','993-9288 Arcu Av.','C1O 9EA','Inverness-shire',1,'16/04/2015'),
+  ('Hilel','Kent',77,12,'(01150) 888331','euismod.enim@hotmail.net','3335 Fringilla Ave','PD1 4PH','Dunbartonshire',1,'21/09/2017'),
+  ('Odysseus','Alston',78,5,'(01563) 676324','elit@outlook.couk','P.O. Box 665, 9613 Eros. Rd.','C4U 7MX','Aberdeenshire',0,'23/12/2021'),
+  ('Gregory','Mejia',79,7,'(01670) 853245','euismod.ac@google.edu','Ap #482-6904 Inceptos St.','X8Y 1TM','Cardiganshire',0,'16/01/2013'),
+  ('Alan','Mcconnell',80,10,'(01115) 672594','nonummy.ut.molestie@outlook.org','5192 Eros. Rd.','ID36 6QJ','Merionethshire',1,'09/11/2011'),
+  ('Avram','Sullivan',81,12,'(01725) 331218','a@google.couk','564-4900 Nunc St.','HG1H 6PD','Banffshire',1,'02/02/2014'),
+  ('Hedda','Stone',82,6,'(01257) 462561','sapien.gravida@yahoo.org','214-6832 Mus. St.','PN09 1KH','Connacht',0,'01/10/2018'),
+  ('Libby','Harmon',83,9,'(01760) 294383','vitae.sodales@aol.org','573-2215 Massa Rd.','KO88 2BH','Connacht',0,'02/07/2015'),
+  ('Colin','Freeman',84,9,'(01939) 866521','velit@protonmail.net','443-8119 Senectus Rd.','TF46 2QQ','Leinster',0,'04/01/2014'),
+  ('Malik','Hale',85,9,'(01223) 058733','adipiscing.elit@google.net','583 Ante Street','O2B 1XH','Munster',1,'09/01/2016'),
+  ('Dean','Bullock',86,10,'(01255) 751658','est.nunc@hotmail.edu','292-9382 Pharetra Avenue','SD1 8FD','Cardiganshire',0,'20/04/2019'),
+  ('Zoe','Moran',87,8,'(01683) 966156','aliquet.phasellus.fermentum@hotmail.com','858-8585 Eu Avenue','O3E 6XX','Leicestershire',1,'30/03/2014'),
+  ('Wade','Frye',88,8,'(01742) 928858','at.auctor@outlook.net','605-2893 Sagittis. Rd.','C9O 3VC','Leinster',1,'15/06/2018'),
+  ('Brynn','Manning',89,5,'(01890) 336155','amet.ultricies.sem@icloud.org','Ap #601-1730 Nec Street','N58 8NA','Surrey',0,'04/09/2011'),
+  ('Bert','Meyers',90,3,'(01605) 318086','morbi@aol.ca','Ap #470-4476 Nam Road','KV73 0MG','Montgomeryshire',0,'09/02/2019'),
+  ('Ava','Kidd',91,1,'(01385) 215535','sem.ut@protonmail.ca','653-8353 Auctor, Av.','JD91 8PU','Norfolk',0,'03/11/2017'),
+  ('Alan','Landry',92,12,'(01682) 958392','ultricies.ornare@yahoo.org','409-4636 A, Avenue','P3W 5WW','Nottinghamshire',1,'17/10/2013'),
+  ('Gisela','Guerrero',93,7,'(01614) 041684','sodales.elit@yahoo.ca','P.O. Box 931, 4149 Nec, Av.','W8 1JB','Ulster',1,'29/01/2013'),
+  ('Xavier','Gibson',94,3,'(01038) 486852','mollis.non.cursus@google.net','P.O. Box 369, 2703 Massa. St.','GT1 7YU','Leinster',0,'06/09/2018'),
+  ('Paloma','Turner',95,10,'(01695) 183566','pede.nec.ante@outlook.ca','Ap #793-8918 Donec St.','I6V 1AE','Connacht',1,'10/09/2018'),
+  ('Igor','Lindsey',96,6,'(01426) 441594','pharetra.nibh.aliquam@aol.edu','Ap #978-3816 Lacinia Street','Y9 1JB','Ulster',1,'16/09/2020'),
+  ('Karleigh','Nolan',97,7,'(01117) 430261','et.ultrices.posuere@icloud.org','457-7317 Ac Street','GU0 1VM','Connacht',0,'07/12/2015'),
+  ('Cecilia','Wiley',98,14,'(01710) 958421','id.libero.donec@icloud.couk','951-4783 Ac Road','EO45 2KW','Denbighshire',1,'20/05/2019'),
+  ('Madeline','Rhodes',99,14,'(01875) 369531','odio.nam@icloud.edu','Ap #547-3890 Euismod Avenue','VQ2 6NQ','Warwickshire',0,'27/12/2020'),
+  ('Ella','Fulton',100,14,'(01301) 985697','id.risus@google.org','Ap #328-8033 Nulla. Road','Y61 8CI','Connacht',0,'03/07/2018');
+
+  CREATE TABLE [Offices] (
+    [OfficeID] INTEGER ,
+    [Descriptions] VARCHAR(100),
+	[MaxDuration] VARCHAR(100),
+	[CostPerDay] VARCHAR(100),
+	
+
+	CONSTRAINT [PK_Office] PRIMARY KEY (OfficeID)
+	);
+
+	
+	INSERT INTO [Offices] (OfficeID,Descriptions,MaxDuration,CostPerDay)
+	VALUES
+	('1','Large','3','30'),
+	('2','Large','6','25'),
+	('3','Small','12','20'),
+	('4','Small','12','20'),
+	('5','Small','12','20'),
+	('6','Small','12','20'),
+	('7','Large','12','20'),
+	('8','Medium','12','20'),
+	('9','Large','12','20'),
+	('10','Large','12','20');
+
+	CREATE TABLE [Booking] (
+    [BookingID] INTEGER ,
+    [ClientID] INTEGER,
+	[DateOfBooking] date,
+	[OfficeID] INTEGER,
+	[StartDate] date,
+	[Duration] VARCHAR(100),
+
+	
+	constraint [PK_BookingComposite] PRIMARY KEY (BookingID,clientid),
+	CONSTRAINT [FK_Client] FOREIGN KEY (ClientID) REFERENCES [Client]([ClientID]),
+	CONSTRAINT [FK_Office] FOREIGN KEY (OfficeID) REFERENCES [Offices]([OfficeID])
+	);
+
+	INSERT INTO [Booking] (BookingID,ClientID,DateOfBooking,OfficeID,StartDate,Duration)
+	VALUES
+	('1','3','12-1-2022','3','3-2-2022','9');
+
+	 
+
+
+	
+
+
+	
+

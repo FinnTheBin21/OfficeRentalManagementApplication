@@ -1,0 +1,335 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B8AF7513-41BD-4C55-90C9-B846B55154AC}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Simpsons_6068</RootNamespace>
+    <AssemblyName>Simpsons 6068</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="System">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddCompany.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddCompany.Designer.cs">
+      <DependentUpon>AddCompany.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Booking Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Booking Form.Designer.cs">
+      <DependentUpon>Booking Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bookings.cs" />
+    <Compile Include="Client.cs" />
+    <Compile Include="ClientInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClientInvoice.Designer.cs">
+      <DependentUpon>ClientInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClientSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClientSearch.Designer.cs">
+      <DependentUpon>ClientSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ComboBoxItems.cs" />
+    <Compile Include="Company.cs" />
+    <Compile Include="Connection.cs" />
+    <Compile Include="EnterStaffDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EnterStaffDetails.Designer.cs">
+      <DependentUpon>EnterStaffDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Exception1.cs" />
+    <Compile Include="EnterClientDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EnterClientDetails.Designer.cs">
+      <DependentUpon>EnterClientDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Help.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help.Designer.cs">
+      <DependentUpon>Help.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoice.Designer.cs">
+      <DependentUpon>Invoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InvoiceReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InvoiceReportForm.Designer.cs">
+      <DependentUpon>InvoiceReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment.Designer.cs">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SimpsonsDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SimpsonsDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SimpsonsDataSet11.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SimpsonsDataSet11.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Staff.cs" />
+    <Compile Include="UpdateBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateBooking.Designer.cs">
+      <DependentUpon>UpdateBooking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateClient.Designer.cs">
+      <DependentUpon>UpdateClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateStaff.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateStaff.Designer.cs">
+      <DependentUpon>UpdateStaff.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VeiwAllPayments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VeiwAllPayments.Designer.cs">
+      <DependentUpon>VeiwAllPayments.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddCompany.resx">
+      <DependentUpon>AddCompany.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Booking Form.resx">
+      <DependentUpon>Booking Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BookingReport.rdlc" />
+    <EmbeddedResource Include="Client.rdlc" />
+    <EmbeddedResource Include="ClientInvoice.resx">
+      <DependentUpon>ClientInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ClientSearch.resx">
+      <DependentUpon>ClientSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnterClientDetails.resx">
+      <DependentUpon>EnterClientDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnterStaffDetails.resx">
+      <DependentUpon>EnterStaffDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help.resx">
+      <DependentUpon>Help.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoice.resx">
+      <DependentUpon>Invoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InvoiceReportForm.resx">
+      <DependentUpon>InvoiceReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menu.resx">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment.resx">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="InvoiceClient.rdlc" />
+    <EmbeddedResource Include="UpdateBooking.resx">
+      <DependentUpon>UpdateBooking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateClient.resx">
+      <DependentUpon>UpdateClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateStaff.resx">
+      <DependentUpon>UpdateStaff.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VeiwAllPayments.resx">
+      <DependentUpon>VeiwAllPayments.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SimpsonsDataSet1.xsc">
+      <DependentUpon>SimpsonsDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="SimpsonsDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SimpsonsDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SimpsonsDataSet1.xss">
+      <DependentUpon>SimpsonsDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="SimpsonsDataSet11.xsc">
+      <DependentUpon>SimpsonsDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="SimpsonsDataSet11.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SimpsonsDataSet11.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SimpsonsDataSet11.xss">
+      <DependentUpon>SimpsonsDataSet11.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\biaoqing_011_icon-icons.com_75857 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\biaoqing_005_icon-icons.com_75851 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fun-monkey..jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\moneky with gun.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled-1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gradient.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\go-back-arrow.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\question-mark.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\go-back-arrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\question-mark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finished logo%2805-03-2022%29 small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finished logo%2805-03-2022%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finished logo medium%2808-03-2022%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\matrix back space.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\matrix question mark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MATRIX BACKGROU.JPG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MATRIX BACKGROUND FINISHED.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu logo%2805-03-2022%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu gradient.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu icon finished.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finished logo%2805-03-2022%29 fr reprt.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
